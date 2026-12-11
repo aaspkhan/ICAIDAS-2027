@@ -1,0 +1,494 @@
+// ---------------------------------------------------------------------------
+// ICAIDAS 2027 – single source of truth for all website content.
+// Edit this file to update the site. When Supabase is added later, these
+// objects can be replaced by data fetched from tables (see src/services/).
+// ---------------------------------------------------------------------------
+
+export const conference = {
+  shortName: "ICAIDAS 2027",
+  acronym: "ICAIDAS",
+  year: 2027,
+  titleLine1: "International Conference on Agentic AI for",
+  titleLine2: "Intelligent Decision-Making and Autonomous Systems",
+  fullName:
+    "International Conference on Agentic AI for Intelligent Decision-Making and Autonomous Systems",
+  mode: "Hybrid Mode (Online & Offline)",
+  dates: {
+    day1: { day: "30", suffix: "th", label: "30th July 2027" },
+    day2: { day: "31", suffix: "st", label: "31st July 2027" },
+    monthYear: "JULY 2027",
+    range: "30th and 31st July 2027",
+  },
+  venueShort: "SRM IST, Tiruchirappalli",
+  proposedWebsite: "www.icaidas2027.org",
+  // Proceedings partner – still at proposal stage.
+  proceedings: {
+    label: "Proceedings (to be proposed)",
+    publisher: "IET Conference Proceedings",
+    fullName: "IET Conference Proceedings (to be proposed)",
+    url: "https://digital-library.theiet.org/content/conferences",
+  },
+  // Paper submission portal. Replace with the real CMT link once created.
+  submissionUrl: "https://cmt3.research.microsoft.com/ICAIDAS2027",
+  contactEmail: "hod.cse@ist.srmtrichy.edu.in",
+  aboutVideo: "https://www.youtube.com/embed/Ajsnl6-NpwY",
+  mapEmbed:
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3917.105612194349!2d78.75247028636714!3d10.955394326050465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baafb9b231ae861%3A0xe015b4e7a6e2c2d6!2sSRM%20Institute%20of%20Science%20%26%20Technology%2C%20Tiruchirapalli%20Campus!5e0!3m2!1sen!2sin!4v1710017362297!5m2!1sen!2sin",
+  // Set to e.g. { name: "Your Name", url: "https://github.com/you" } to show a credit in the footer.
+  developedBy: null,
+};
+
+export const organizedBy = [
+  "Department of Computer Science and Engineering",
+  "SRM Institute of Science and Technology,",
+  "SRM Nagar, Irungalur Near Samayapuram Toll Plaza,",
+  "Trichy Chennai Highway, Tiruchirappalli,",
+  "Tamil Nadu - 621105, India.",
+];
+
+export const aboutConference = [
+  "The International Conference on Agentic AI for Intelligent Decision-Making and Autonomous Systems (ICAIDAS 2027) aims to provide an international platform for researchers, academicians, research scholars and industry professionals to present and discuss emerging developments in Agentic Artificial Intelligence, autonomous reasoning, intelligent decision-making and autonomous systems.",
+  "The conference focuses on emerging research advances in Agentic AI, particularly intelligent architectures, autonomous reasoning, goal-oriented planning and decision-making capabilities. It brings together researchers working on autonomous AI agents that can interact, collaborate, learn and execute complex tasks across computational and real-world environments.",
+  "It provides opportunities to explore developments in large language model-based agents, tool-augmented intelligence, knowledge integration, multi-agent collaboration, adaptive learning and intelligent decision-support methodologies, and encourages interdisciplinary research addressing real-world challenges in healthcare, cybersecurity, finance, smart manufacturing, Industry 5.0 and intelligent infrastructure.",
+];
+
+export const objectives = [
+  "To provide an international platform for presenting innovative research in Agentic Artificial Intelligence.",
+  "To promote research on autonomous reasoning, planning, learning and intelligent decision-making.",
+  "To encourage interdisciplinary collaboration between academia, research institutions and industry.",
+  "To explore practical applications of autonomous AI agents across diverse domains.",
+  "To address challenges related to trustworthy, secure, responsible and explainable AI.",
+  "To facilitate knowledge exchange and establish research collaborations among participating institutions.",
+];
+
+export const tracks = [
+  {
+    title: "Agentic AI in Healthcare & Biomedical Systems",
+    topics: [
+      "Autonomous Clinical Decision Support, Medical Diagnosis and Patient Care",
+      "Multi-Agent Healthcare Coordination, Drug Discovery and Biomedical Research",
+    ],
+  },
+  {
+    title: "Agentic AI in Finance, Banking & FinTech",
+    topics: [
+      "Autonomous Financial Advisory, Credit Assessment and Fraud Detection",
+      "Agentic Banking, Intelligent Transactions and Algorithmic Trading",
+    ],
+  },
+  {
+    title: "Agentic AI in Cybersecurity & Digital Infrastructure",
+    topics: [
+      "Autonomous Threat Detection, Security Monitoring and Incident Response",
+      "Multi-Agent Cyber Defence, Vulnerability Assessment and Digital Forensics",
+    ],
+  },
+  {
+    title: "Agentic AI in Education & Intelligent Learning",
+    topics: [
+      "Autonomous AI Tutors, Personalised Learning and Adaptive Assessment",
+      "Agentic Research Assistants, Academic Administration and Knowledge Discovery",
+    ],
+  },
+  {
+    title: "Agentic AI in Business & Enterprise Automation",
+    topics: [
+      "Autonomous Business Operations, Workflow Automation and Process Optimisation",
+      "AI Agents for Marketing, Customer Experience and Business Intelligence",
+    ],
+  },
+  {
+    title: "Agentic AI in Smart Cities, IoT & Connected Systems",
+    topics: [
+      "Autonomous Smart City Management, Intelligent Transportation and Infrastructure",
+      "Agentic IoT, Industrial IoT and Edge-Based Intelligent Applications",
+    ],
+  },
+  {
+    title: "Agentic AI in Agriculture & Sustainable Development",
+    topics: [
+      "Autonomous Precision Agriculture, Smart Farming and Crop Management",
+      "Agentic Environmental Monitoring, Renewable Energy and Rural Development",
+    ],
+  },
+  {
+    title: "Agentic AI in Robotics, Manufacturing & Industry 5.0",
+    topics: [
+      "Autonomous Robotics, Intelligent Control and Human-Robot Collaboration",
+      "Multi-Agent Manufacturing, Predictive Maintenance and Industrial Automation",
+    ],
+  },
+  {
+    title: "Agentic AI in Transportation & Autonomous Mobility",
+    topics: [
+      "Autonomous Vehicles, Intelligent Navigation and Traffic Management",
+      "Agentic Logistics, Fleet Management and Supply Chain Transportation",
+    ],
+  },
+  {
+    title: "Agentic AI in Law, Governance & Public Administration",
+    topics: [
+      "Autonomous Legal Research, Contract Analysis and Regulatory Compliance",
+      "Agentic E-Governance, Public Service Automation and Administrative Decision Support",
+    ],
+  },
+];
+
+// `date: null` renders as "To be announced". Add `extended` / `original`
+// later if deadlines are extended (the old date is shown struck through).
+export const keyDates = [
+  { label: "Paper Submission Deadline", date: null },
+  { label: "Acceptance Notification", date: null },
+  { label: "Camera Ready Submission", date: null },
+  { label: "Conference Dates", date: "30th and 31st July 2027", highlight: true },
+];
+
+export const schedule = [
+  {
+    title: "Day 1 Conference (30th July 2027)",
+    rows: [
+      ["09.30am - 10.00am", "Inauguration"],
+      ["10.00am - 10.45am", "Keynote Seminar"],
+      ["10.45am - 11.00am", "Session Break"],
+      ["11.00am - 01.00pm", "Technical Presentation I (Parallel 06 Sessions)"],
+      ["01.00pm - 01.40pm", "Lunch Break"],
+      ["01.40pm - 03.00pm", "Technical Presentation II (Parallel 06 Sessions)"],
+      ["03.00pm - 03.10pm", "Tea Break"],
+      ["03.10pm - 04.00pm", "Technical Presentation III (Parallel 06 Sessions)"],
+    ],
+    closing: "First Day Technical Sessions Closed (04.00pm)",
+  },
+  {
+    title: "Day 2 Conference (31st July 2027)",
+    rows: [
+      ["09.30am - 10.10am", "Keynote Seminar"],
+      ["10.10am - 10.20am", "Session Break"],
+      ["10.20am - 11.30am", "Technical Presentation IV (Parallel 06 Sessions)"],
+      ["11.30am - 11.40am", "Tea Break"],
+      ["11.40am - 01.00pm", "Technical Presentation V (Parallel 06 Sessions)"],
+      ["01.00pm - 01.40pm", "Lunch Break"],
+      ["01.40pm - 03.00pm", "Technical Presentation VI (Parallel 06 Sessions)"],
+      ["03.00pm - 03.10pm", "Tea Break"],
+      ["03.10pm - 04.10pm", "Technical Presentation VII (Parallel 06 Sessions)"],
+      ["04.10pm - 04.40pm", "Valedictory Function"],
+    ],
+    closing: "Second Day Technical Sessions Closed (04.40pm)",
+  },
+];
+
+export const presentation = {
+  time: "10 Minutes",
+  format: "Power Point Presentation (PPT)",
+};
+
+export const registrationGuidelines = [
+  "For each accepted paper, at least one of the authors must register for the conference.",
+  "One registration in the Student category allows one paper presentation/publication.",
+  "Registration in the Author's Registration Category is mandatory for the presentation of the paper in the conference and for its inclusion in the conference proceedings.",
+  "If one of the authors of the paper has registered in the Author's Registration Category, all other authors of the paper may register under the Co-Author's Registration Category if they wish to attend the conference.",
+];
+
+export const feeCategories = [
+  "Student / Research Scholar",
+  "Faculty / Academician",
+  "Industry Professional",
+  "Co-Author / Attendee",
+];
+
+// `null` renders as "To be announced".
+export const fees = [
+  { region: "Authors from India (INR)", values: [null, null, null, null] },
+  { region: "Authors from outside India (USD)", values: [null, null, null, null] },
+];
+
+export const authorGuidelines = {
+  maxPages: 6,
+  templates: {
+    word: "/templates/IET-Conference-Paper-Template.docx",
+    latex: "/templates/IET-Conference-Paper-LaTeX-Template.zip",
+  },
+  reviewProcess: [
+    "At first, the manuscripts received would be evaluated from the purview of the scope of this conference.",
+    "Screened submissions undergo an initial quality check through Turnitin Software for potential similarity with published literature.",
+    "Subsequently, the manuscripts with a similarity index of less than 5 percent would be sent for single-blind review by three independent referees.",
+    "A consensus of three reviewers would be mandatory for the acceptance of manuscripts.",
+    "One reviewer would not review more than three manuscripts.",
+  ],
+  publication: [
+    "The top 10 papers will be published in a Scopus indexed journal.",
+    "The next 20-40 papers will be published as chapters in Scopus indexed books.",
+    "All remaining accepted and registered papers will be included in the conference proceedings, proposed for publication with IET Conference Proceedings (to be proposed).",
+  ],
+};
+
+export const speakers = [
+  {
+    name: "SATISH KABADE",
+    image: "/images/speakers/satish-kabade.jpg",
+    lines: [
+      { text: "Solutions Architect / Technical Lead (Jul 2023 – Present)", strong: true },
+      { text: "Communication Experts Inc. (CEI)" },
+      { text: "Assigned to Teachers' Retirement System of the City of New York (TRS) — Project: ASPEN" },
+    ],
+  },
+  {
+    name: "Anup Kagalkar",
+    image: "/images/speakers/anup-kagalkar.jpg",
+    lines: [
+      { text: "Technical Lead", strong: true },
+      { text: "SAGITEC SOLUTIONS LLC" },
+      { text: "TAMPA, FL (Feb 2015 - Present)", italic: true },
+    ],
+  },
+  {
+    name: "Elena Pavlyukova",
+    image: "/images/speakers/elena-pavlyukova.jpg",
+    lines: [
+      { text: "Scientific Secretary of the Russian URSI Committee", strong: true },
+      { text: "Senior Researcher" },
+      { text: "Kotelnikov Institute of Radioengineering and Electronics RAS" },
+    ],
+  },
+  {
+    name: "Prof Sergey V. Selishchev",
+    image: "/images/speakers/sergey-selishchev.jpg",
+    lines: [
+      { text: "Director", strong: true },
+      { text: "Institute for Biomedical Systems" },
+      { text: "National Research University of Electronic Technology (MIET)" },
+    ],
+  },
+  {
+    name: "Prof. Thierry GEOFFRE",
+    image: "/images/speakers/thierry-geoffre.jpg",
+    lines: [
+      { text: "Associate Professor in Teaching and Learning French in Pre- and Primary School", strong: true },
+      { text: "University of Luxembourg, Luxembourg" },
+    ],
+    email: "thierry.geoffre@uni.lu",
+  },
+  {
+    name: "Trystan GEOFFRE",
+    image: "/images/speakers/trystan-geoffre.jpg",
+    lines: [
+      { text: "AI Architect and Researcher", strong: true },
+      { text: "Edulwise (Societal Impact Company), Luxembourg" },
+    ],
+    email: "Trystan@edulwise.lu",
+  },
+  {
+    name: "Divyansh Saxena",
+    image: "/images/speakers/divyansh-saxena.jpg",
+    lines: [
+      { text: "Manager at Tredence Inc.", strong: true },
+      { text: "Snowflake Data Superhero" },
+    ],
+  },
+];
+
+export const committee = {
+  vicePatron: [
+    "Dr. R. Shivakumar, Chairman, SRM Group of Institutions (Ramapuram & Tiruchirappalli)",
+    "Mr. S. Niranjan, Co-Chairman, SRM Group of Institutions (Ramapuram & Tiruchirappalli)",
+  ],
+  chiefPatron: [
+    "Dr. N. Sethuraman, Chief Director, SRM Group of Institutions (Ramapuram & Tiruchirappalli)",
+    "Dr. Md. Sameeruddin Khan, Pro Vice-Chancellor, SRM Group of Institutions, Tiruchirappalli",
+  ],
+  patron: [
+    "Dr. G. Vairavel, Director (Academics), SRM Group of Institutions (Ramapuram & Tiruchirappalli)",
+    "Dr. Karthikeyan Rajagopal, Director (Research), SRM Group of Institutions (Ramapuram & Tiruchirappalli)",
+    "Dr. K. Devendranath Ramkumar, Dean of Research, SRM Group of Institutions, Tiruchirappalli Campus",
+    "Dr. R. Balasundaram, Dean, Faculty of Engineering and Technology, SRM Institute of Science and Technology, Tiruchirappalli",
+  ],
+  chair: [
+    "Dr. S. Kanaga Suba Raja, Professor and Head, Department of Computer Science and Engineering, SRM Institute of Science and Technology, Tiruchirappalli",
+  ],
+  coChair: [
+    "Dr. S. Shanmuga Priya, Associate Professor, Department of Artificial Intelligence and Data Science, SRM Institute of Science and Technology, Tiruchirappalli",
+  ],
+  convenors: [
+    "Dr. P. Shanmuga Sundari, Assistant Professor, Department of Computer Science and Engineering, SRM Institute of Science and Technology, Tiruchirappalli",
+    "Dr. Himanshu Rai, Assistant Professor, Department of Artificial Intelligence and Data Science, SRM Institute of Science and Technology, Tiruchirappalli",
+  ],
+  technicalChair: [
+    ["Dr. Jubilant J. Kizhakkethottam", "Professor"],
+    ["Dr. Senthil Kumar P", "Associate Professor"],
+    ["Dr. Siva Subramanian R", "Associate Professor"],
+    ["Dr. Sathish Kumar K", "Associate Professor"],
+    ["Dr. Rahul Shrivastava", "Associate Professor"],
+    ["Dr. Dhanasekaran K", "Associate Professor"],
+    ["Dr. Chitradevi D.", "Associate Professor"],
+  ],
+  treasurers: [
+    ["Mr. J. Paul RajaSingh", "Assistant Professor"],
+    ["Dr. K. R. Saranya", "Assistant Professor"],
+    ["Dr. S. Sivakumar", "Assistant Professor"],
+    ["Dr. L. Josephine Usha", "Assistant Professor"],
+    ["Ms. R. Sharanya", "Assistant Professor"],
+    ["Dr. N. Saranya", "Assistant Professor"],
+    ["Dr. V. Mani", "Assistant Professor"],
+    ["Dr. S. Rahmath Nisha", "Assistant Professor"],
+    ["Dr. Sarswati S.", "Assistant Professor"],
+  ],
+  members: [
+    ["Dr. S. Sakthivel", "Assistant Professor"],
+    ["Mr. Ajey Prasaath K. B.", "Assistant Professor"],
+    ["Mr. Naresh Kumar R", "Assistant Professor"],
+    ["Dr. Muthukumar M.", "Assistant Professor"],
+    ["Dr. J. Jegan", "Assistant Professor"],
+    ["Mr. Hariharan", "Assistant Professor"],
+    ["Dr. S. Shargunam", "Assistant Professor"],
+    ["Dr. Deena Rose", "Assistant Professor"],
+    ["Dr. R. Bhaskar", "Assistant Professor"],
+  ],
+  students: [
+    ["Vishal Raswanth N", "III CSE A"],
+    ["Mauleeswar U", "III CSE A"],
+    ["Gayathri M S", "III CSE B"],
+    ["Madhumitha T S", "III CSE B"],
+    ["Sachin R. B.", "III DS"],
+    ["Santhosh N. M.", "III DS"],
+    ["Dhanvanth P.", "III DS"],
+    ["Thrisha A.", "III DS"],
+    ["Gnyaaneshwar G", "III DS"],
+    ["Mirthula N.", "III DS"],
+    ["Drishtanta Raj Borah", "III AI"],
+    ["Samyuktha U", "III AI"],
+    ["Shrikalyan K", "III AI"],
+    ["Kiruthik B", "III AI"],
+    ["V. Pooja", "III IoT"],
+    ["Yaswanth Kumar S", "III BCT"],
+    ["Esha", "II CSE A"],
+    ["Jasper Paul", "II CSE A"],
+  ],
+};
+
+export const contacts = {
+  chairs: {
+    title: "Chair & Co-Chair",
+    people: [
+      { name: "Dr. S. Kanaga Suba Raja", phone: "+91 9980884400" },
+      { name: "Dr. S. Shanmuga Priya", phone: "+91 94438 76946" },
+    ],
+  },
+  convenors: {
+    title: "Convenors",
+    people: [
+      { name: "Dr. P. Shanmuga Sundari", phone: "+91 9994467766" },
+      { name: "Dr. Himanshu Rai", role: "Assistant Professor", phone: "+91 79912 70508" },
+    ],
+  },
+  address: [
+    "SRM Institute of Science and Technology",
+    "Tiruchirappalli",
+    "Irungalur, Near Samayapuram Toll Plaza",
+    "Tiruchirappalli - 621105",
+  ],
+};
+
+export const advisoryIntro = [
+  "Back in 2003, SRM set up an International Advisory Board (IAB) consisting of 31 Distinguished Deans, Directors and professors from top universities across the world. SRM's IAB is the first across the Indian University system. IAB works towards helping SRMIST set Global Standards and Internationalize through bringing globally acclaimed curriculum, research and teaching methodology to its students and faculty members.",
+  "Now over 50+ Members are on IAB and they are from the best of the universities across the world including Harvard Business School, Kennedy Public School (Harvard University), MIT, Stanford, LSE, UC Berkeley, Cambridge, NUS among others.",
+];
+
+export const advisoryBoard = {
+  international: [
+    ["Dr. Jiankun Hu", "The University of New South Wales", "Australia"],
+    ["Dr. Osvaldo Gervasi", "University of Perugia", "Italy"],
+    ["Dr. Tunde Olabiyisi", "Ladoke Akintola University of Technology", "Nigeria"],
+    ["Dr. George Ghinea", "Brunel University", "United Kingdom"],
+    ["Dr. Rahim Tafazolli", "University of Surrey", "United Kingdom"],
+    ["Dr. Chua Sook Ling @ Landa Chua", "Multimedia University", "Malaysia"],
+    ["Dr. Atma Sahu", "Coppin State University", "USA"],
+    ["Dr. PaO-Ann Hsiung", "National Chung Cheng University", "Taiwan"],
+    ["Dr. Hadi Susanto", "Khalifa University", "UAE"],
+    ["Dr. Girijesh Prasad", "Ulster University", "United Kingdom"],
+    ["Dr. Kawal Sawhney", "University of Oxford", "United Kingdom"],
+    ["Dr. Zhenlu Cui", "Fayetteville State University", "USA"],
+    ["Dr. Stefano Mariani", "University of Milan", "Italy"],
+  ],
+  national: [
+    ["Dr. S. Thamarai Selvi", "Thiruvalluvar University", "Vellore"],
+    ["Dr. P. Yogesh", "Anna University", "Chennai"],
+    ["Dr. R N Kulkarni", "Ballari Institute of Technology & Management", "Ballari"],
+    ["Dr. A. Amuthan", "Puducherry Technological University", "Puducherry"],
+    ["Dr. S. Mary Saira Bhanu", "National Institute of Technology", "Tiruchirappalli"],
+    ["Dr. R. Rajesh", "Central University of Kerala", "Kerala"],
+    ["Dr. R. Baskaran", "Anna University", "Chennai"],
+    ["Dr. PJA Alphonse", "National Institute of Technology", "Tiruchirappalli"],
+    ["Dr. R. S. Bhuvaneswaran", "Anna University", "Chennai"],
+    ["Dr. R. Dhanalakshmi", "IIIT", "Tiruchirappalli"],
+    ["Dr. R. Bala venkata Subramanyam", "National Institute of Technology", "Warangal"],
+    ["Dr. Pandiri Venkatesh", "IIITDM Kancheepuram", "Chennai"],
+    ["Dr. C. Valliamma", "Anna University", "Chennai"],
+    ["Dr. Ponsy. R. K. Sathiyabama", "Anna University", "Chennai"],
+    ["Dr. V. Akila", "Puducherry Technological University", "Puducherry"],
+    ["Dr. S.Janakiraman", "Pondicherry University", "Pondicherry"],
+    ["Dr. J. Arul Valan", "National Institute of Technology", "Nagaland"],
+    ["Dr. K. Kathiravan", "SRM Group of Institutions, Ramapuram Campus", "Chennai"],
+  ],
+};
+
+export const aboutUniversity = {
+  university:
+    "One of the best universities in India, SRM Institute of Science and Technology (with NIRF ranking 18 under the university category all over India along with NAAC A++ grade) offers a wide range of undergraduate, graduate, and doctorate programmes in six faculties: engineering and technology, management, medicine and health sciences, science and humanities, law, and agricultural sciences. Its campuses are located in and around Chennai, Tiruchirappalli (in TN), Modinagar (in UP), and Sonepat (in Haryana). All of these locations are close to Delhi NCR, Amaravati (in AP), and Gangtok (in Sikkim).",
+  department:
+    "The department of Computer Science and Engineering at SRM Institute of Science and Technology, Trichy was established in the year 2021 with the aim of giving standard education to the students and help them reach their full potential. The department strives to achieve its key objectives by providing top-notch IT infrastructure, creating a world-class environment for learning and research, collaborating with industry leaders to adopt industry best practices, and promoting moral and ethical values. The experienced faculty finds it easier to produce top-notch engineers due to the students' promptness to learn, resulting in their recruitment by prestigious companies worldwide. The department's renowned undergraduate education is complemented by its emphasis on preparing students to tackle real-world challenges.",
+  vision:
+    "The department's primary goal is to provide quality education in Computer Science and Engineering and produce highly competent engineers who can serve the society on a global level.",
+  mission:
+    "Our goal is to provide industry-oriented training that prepares our graduates for real-world challenges, while also emphasizing the need for ethical conduct and social responsibility.",
+};
+
+export const travel = {
+  sections: [
+    {
+      icon: "pin",
+      title: "Historical Significance",
+      text: "Tiruchirappalli, commonly known as Trichy, has a rich historical legacy dating back over two millennia. Once a prominent stronghold of the Chola dynasty, Trichy flourished under the rule of the Nayak dynasty. Iconic landmarks such as the Rockfort Temple and the Ranganathaswamy Temple in Srirangam bear testament to the city's ancient heritage and architectural marvels.",
+    },
+    {
+      icon: "star",
+      title: "Geographical Features",
+      text: "Nestled amidst the scenic beauty of Tamil Nadu, Tiruchirappalli boasts of the majestic Cauvery River flowing through its heart. The city is characterized by its rocky outcrops and lush greenery, creating a picturesque backdrop for its urban landscape. The surrounding agricultural region contributes significantly to the state's agricultural output, with rice paddies and verdant fields dotting the countryside.",
+    },
+  ],
+  placesToVisit: [
+    ["Ranganathaswamy Temple", "One of the largest functioning Hindu temples in the world, dedicated to Lord Ranganatha, an incarnation of Lord Vishnu."],
+    ["Rockfort Temple", "A historic fort complex with rock-cut temples and a towering rock formation offering panoramic views of the city."],
+    ["Srirangam Island", "Home to the Sri Ranganathaswamy Temple, a UNESCO World Heritage Site and one of the most important pilgrimage sites in Hinduism."],
+    ["Kallanai Dam", "An ancient dam built across the River Kaveri, considered one of the oldest water-diversion structures in the world."],
+    ["Jambukeswarar Temple", "A renowned Shiva temple known for its architectural grandeur and religious significance."],
+    ["St. Joseph's Church", "A beautiful colonial-era church known for its stunning architecture and serene ambiance."],
+    ["Government Museum", "A repository of historical artifacts, sculptures, and archaeological finds showcasing the region's rich cultural heritage."],
+    ["Viralimalai Murugan Temple", "Situated atop a hill, this temple dedicated to Lord Murugan offers breathtaking views and spiritual solace."],
+  ],
+  attractions: [
+    ["Teppakulam", "A massive temple tank known for its annual float festival and vibrant celebrations."],
+    ["Butterfly Park", "A tranquil sanctuary boasting a variety of butterfly species amidst lush greenery, ideal for nature lovers and photographers."],
+    ["Kudumiyanmalai Temple", "An ancient rock-cut cave temple adorned with exquisite sculptures and intricate carvings, offering a glimpse into the region's architectural splendor."],
+    ["Puliyancholai Waterfalls", "A serene natural retreat nestled in the Eastern Ghats, offering refreshing dips and scenic trails for trekkers and adventure enthusiasts."],
+    ["Mukkombu", "A popular picnic spot featuring a scenic dam and lush gardens, perfect for family outings and leisurely strolls."],
+    ["Anna Science Centre Planetarium", "An educational and interactive facility offering insights into astronomy, space science, and technology through exhibits and multimedia presentations."],
+    ["Amma Mandapam Bathing Ghat", "A historic bathing ghat on the banks of the River Cauvery, frequented by pilgrims and visitors seeking spiritual rejuvenation."],
+    ["Rock Inscriptions of Ucchi Pillayar Temple", "Ancient inscriptions carved on the rock surface near the Ucchi Pillayar Temple, providing glimpses into the region's past."],
+  ],
+  closing: [
+    {
+      icon: "heart",
+      title: "Cultural Heritage",
+      text: "Trichy is a vibrant tapestry of religious diversity and cultural vibrancy. Temples, mosques, and churches coexist harmoniously, reflecting the city's multicultural ethos. Festivals like Pongal, Diwali, and Eid are celebrated with great fervor, with colorful processions, traditional performances, and elaborate rituals that showcase the city's rich cultural heritage. Traditional arts and crafts, including bronze sculptures and silk sarees, are testament to the skill and creativity of local artisans.",
+    },
+    {
+      icon: "trend",
+      title: "Modern Development",
+      text: "Trichy is not just steeped in history; it is also a city on the move, embracing modernity while preserving its cultural roots. Esteemed educational institutions like the National Institute of Technology (NIT) and Bharathidasan University foster academic excellence and innovation. The city's strategic location and robust infrastructure have attracted industrial investment, driving economic growth and creating employment opportunities. With an international airport and well-developed road and rail networks, Trichy serves as a crucial transportation hub connecting it to major cities in India and abroad.",
+    },
+    {
+      icon: "flag",
+      title: "Conclusion",
+      text: "Trichy, with its blend of history, culture, and modernity, offers a captivating tapestry of experiences for visitors and residents alike. Whether exploring ancient temples, bustling markets, or scenic landscapes, Trichy continues to charm and inspire all who set foot in this dynamic city.",
+    },
+  ],
+};
