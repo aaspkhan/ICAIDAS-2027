@@ -1,6 +1,7 @@
 import { Link, useNavigate } from "react-router-dom";
 import {
   aboutConference,
+  collaborators,
   conference,
   keyDates,
   organizedBy,
@@ -25,6 +26,15 @@ function Hero() {
         </h1>
         <p className="hero-acronym">({conference.shortName})</p>
         <p className="hero-mode">{conference.mode}</p>
+        <p className="hero-collab">
+          In collaboration with{" "}
+          {collaborators.map((c, i) => (
+            <span key={c.name}>
+              {i > 0 && " & "}
+              <strong>{c.name}</strong>, {c.country}
+            </span>
+          ))}
+        </p>
 
         <p className="hero-meta">
           <Calendar className="icon-lg" />
@@ -79,6 +89,15 @@ function OrganizedBy() {
         <div>
           {organizedBy.map((l) => (
             <p key={l}>{l}</p>
+          ))}
+        </div>
+        <h3 className="organized-collab-heading">In Collaboration With</h3>
+        <hr />
+        <div>
+          {collaborators.map((c) => (
+            <p key={c.name}>
+              {c.name}, {c.country}
+            </p>
           ))}
         </div>
       </div>

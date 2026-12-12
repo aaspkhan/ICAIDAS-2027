@@ -278,6 +278,8 @@ button {
 }
 
 .hero-mode { margin: 1rem 0 0.75rem; font-size: 0.9rem; font-weight: 500; }
+.hero-collab { max-width: 46rem; margin: 0 auto 0.9rem; font-size: 0.95rem; line-height: 1.5; }
+.hero-collab strong { font-weight: 600; }
 
 .hero-meta {
   display: flex;
@@ -342,6 +344,7 @@ button {
 .organized hr { width: 33%; margin: 1rem 0; border: 0; border-top: 3px solid #fff; }
 .organized-text p { margin: 0.15rem 0; font-size: 1.2rem; }
 .organized-img { max-width: 22rem; }
+.organized .organized-collab-heading { margin-top: 1.75rem; font-size: 1.5rem; }
 
 @media (max-width: 760px) {
   .organized { flex-direction: column; text-align: center; }
@@ -613,6 +616,18 @@ button {
   margin-bottom: 1rem;
 }
 .speaker-photo img { width: 100%; height: 100%; object-fit: cover; }
+.speaker-initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: var(--blue-900);
+  color: #fff;
+  font-size: 2.6rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
 .speaker-card h3 { margin: 0 0 0.5rem; font-size: 1.1rem; color: var(--blue-900); }
 .speaker-card p { margin: 0.15rem 0; font-size: 0.9rem; color: var(--muted); }
 .speaker-card .speaker-role { font-weight: 600; color: #374151; }

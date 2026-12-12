@@ -46,6 +46,12 @@ export const organizedBy = [
   "Tamil Nadu - 621105, India.",
 ];
 
+// Partner universities, shown in the hero and under "Organized By".
+export const collaborators = [
+  { name: "National Chung Cheng University", country: "Taiwan" },
+  { name: "University of Luxembourg", country: "Luxembourg" },
+];
+
 export const aboutConference = [
   "The International Conference on Agentic AI for Intelligent Decision-Making and Autonomous Systems (ICAIDAS 2027) aims to provide an international platform for researchers, academicians, research scholars and industry professionals to present and discuss emerging developments in Agentic Artificial Intelligence, autonomous reasoning, intelligent decision-making and autonomous systems.",
   "The conference focuses on emerging research advances in Agentic AI, particularly intelligent architectures, autonomous reasoning, goal-oriented planning and decision-making capabilities. It brings together researchers working on autonomous AI agents that can interact, collaborate, learn and execute complex tasks across computational and real-world environments.",
@@ -208,9 +214,74 @@ export const authorGuidelines = {
   ],
 };
 
-// Keynote speakers are to be announced. An empty list renders "To be announced".
-// Add entries as { name, image: "/images/speakers/<file>.jpg", lines: [{ text, strong?, italic? }], email? }.
-export const speakers = [];
+// Keynote speakers. `image` is optional: without one, the card shows the
+// speaker's initials. `linkedin` and `email` are optional links.
+export const speakers = [
+  {
+    name: "Prof. Yiu-Wing Leung",
+    image: "/images/speakers/yiu-wing-leung.jpg",
+    lines: [
+      { text: "Professor", strong: true },
+      { text: "Department of Computer Science" },
+      { text: "Hong Kong Baptist University, Kowloon Tong, Hong Kong" },
+    ],
+  },
+  {
+    name: "Dr. Lipo Wang",
+    image: "/images/speakers/lipo-wang.jpg",
+    lines: [
+      { text: "Associate Professor", strong: true },
+      { text: "School of Electrical and Electronic Engineering" },
+      { text: "Nanyang Technological University, Singapore" },
+    ],
+  },
+  {
+    name: "Prof. Elpiniki I. Papageorgiou",
+    image: "/images/speakers/elpiniki-papageorgiou.jpg",
+    lines: [
+      { text: "Professor", strong: true },
+      { text: "Energy Systems Department" },
+      { text: "University of Thessaly, Larissa, Greece" },
+    ],
+  },
+  {
+    name: "Dr. Chin-Shiuh Shieh",
+    image: "/images/speakers/chin-shiuh-shieh.jpg",
+    lines: [
+      { text: "Professor", strong: true },
+      { text: "Department of Electronic Engineering" },
+      { text: "National Kaohsiung University of Science and Technology, Kaohsiung, Taiwan" },
+    ],
+  },
+  {
+    name: "Dr. Maiga Chang",
+    image: "/images/speakers/maiga-chang.jpg",
+    lines: [
+      { text: "Professor", strong: true },
+      { text: "Faculty of Science and Technology" },
+      { text: "Athabasca University, Athabasca, Canada" },
+    ],
+  },
+  {
+    name: "Sathish Krishnamurthy",
+    image: "/images/speakers/sathish-krishnamurthy.jpg",
+    lines: [
+      { text: "Head - Data Engineering", strong: true },
+      { text: "Tiger Analytics" },
+      { text: "Chennai, Tamil Nadu, India" },
+    ],
+    linkedin: "https://www.linkedin.com/in/sathish-krishnamurthy-7a164b2/",
+  },
+  {
+    name: "Divyansh Saxena",
+    image: "/images/speakers/divyansh-saxena.jpg",
+    lines: [
+      { text: "Manager at Tredence Inc.", strong: true },
+      { text: "Snowflake Data Superhero" },
+    ],
+    linkedin: "https://www.linkedin.com/in/divyanshsaxena/",
+  },
+];
 
 export const committee = {
   vicePatron: [

@@ -1,11 +1,24 @@
 import { committee, speakers } from "../data/conference";
 import { TBA } from "../components/Common";
 
+const TITLES = /^(prof|dr|mr|ms|mrs)\.?$/i;
+
+function initials(name) {
+  const parts = name.split(/\s+/).filter((w) => !TITLES.test(w));
+  return (parts[0][0] + (parts.length > 1 ? parts[parts.length - 1][0] : "")).toUpperCase();
+}
+
 function SpeakerCard({ s }) {
   return (
     <article className="speaker-card">
       <div className="speaker-photo">
-        <img src={s.image} alt={s.name} loading="lazy" />
+        {s.image ? (
+          <img src={s.image} alt={s.name} loading="lazy" />
+        ) : (
+          <span className="speaker-initials" aria-hidden="true">
+            {initials(s.name)}
+          </span>
+        )}
       </div>
       <h3>{s.name}</h3>
       {s.lines.map((l) => (
@@ -17,6 +30,11 @@ function SpeakerCard({ s }) {
         </p>
       ))}
       {s.email && <a href={`mailto:${s.email}`}>{s.email}</a>}
+      {s.linkedin && (
+        <a href={s.linkedin} target="_blank" rel="noopener noreferrer">
+          LinkedIn profile
+        </a>
+      )}
     </article>
   );
 }
