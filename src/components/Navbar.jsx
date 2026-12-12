@@ -10,7 +10,6 @@ const links = [
     label: "Author Guidelines",
     children: [
       { to: "/registration", label: "Instructions" },
-      { to: "/#registration", label: "Registration & Pricing" },
       { to: "/submissions", label: "Paper Submission" },
     ],
   },

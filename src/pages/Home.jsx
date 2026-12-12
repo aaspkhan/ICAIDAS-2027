@@ -6,11 +6,10 @@ import {
   keyDates,
   organizedBy,
   presentation,
-  registrationGuidelines,
   schedule,
   tracks,
 } from "../data/conference";
-import { CheckList, SectionTitle, TBA } from "../components/Common";
+import { SectionTitle, TBA } from "../components/Common";
 import { ArrowRight, Calendar, ChevronRight, Pin } from "../components/Icons";
 
 function Hero() {
@@ -237,23 +236,6 @@ function Schedule() {
   );
 }
 
-function Registration() {
-  return (
-    <section className="section scroll-target" id="registration">
-      <SectionTitle first="REGISTRATION &" second="PRICING" />
-      <div className="container-md">
-        <h3 className="sub-heading">Registration Guidelines:</h3>
-        <CheckList items={registrationGuidelines} />
-
-        <h3 className="sub-heading">Per Person Registration Fee Structure:</h3>
-        <p>
-          <TBA />
-        </p>
-      </div>
-    </section>
-  );
-}
-
 function Venue() {
   return (
     <section className="section scroll-target" id="venue">
@@ -303,7 +285,6 @@ export default function Home() {
       <CallForPapers />
       <KeyDates />
       <Schedule />
-      <Registration />
       <Venue />
       <Speakers />
     </>

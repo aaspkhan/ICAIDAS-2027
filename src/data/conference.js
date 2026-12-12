@@ -19,7 +19,7 @@ export const conference = {
     monthYear: "JULY 2027",
     range: "30th and 31st July 2027",
   },
-  venueShort: "SRM IST, Tiruchirappalli",
+  venueShort: "SRM Institute of Science and Technology",
   proposedWebsite: "www.icaidas2027.org",
   // Proceedings partner – still at proposal stage.
   proceedings: {
