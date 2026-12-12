@@ -2,8 +2,6 @@ import { Link, useNavigate } from "react-router-dom";
 import {
   aboutConference,
   conference,
-  feeCategories,
-  fees,
   keyDates,
   organizedBy,
   presentation,
@@ -229,29 +227,9 @@ function Registration() {
         <CheckList items={registrationGuidelines} />
 
         <h3 className="sub-heading">Per Person Registration Fee Structure:</h3>
-        <p className="note">All registration fees are to be announced.</p>
-        <div className="table-wrap">
-          <table className="table">
-            <thead>
-              <tr>
-                <th>Category</th>
-                {feeCategories.map((c) => (
-                  <th key={c}>{c}</th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {fees.map((row) => (
-                <tr key={row.region}>
-                  <td>{row.region}</td>
-                  {row.values.map((v, i) => (
-                    <td key={i}>{v ?? <TBA />}</td>
-                  ))}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <p>
+          <TBA />
+        </p>
       </div>
     </section>
   );

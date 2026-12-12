@@ -1,4 +1,5 @@
 import { committee, speakers } from "../data/conference";
+import { TBA } from "../components/Common";
 
 function SpeakerCard({ s }) {
   return (
@@ -64,11 +65,17 @@ export default function Program() {
     <div className="page-grey">
       <section className="page container-xl scroll-target" id="keynote">
         <h1 className="page-heading">KEYNOTE SPEAKERS</h1>
-        <div className="speaker-grid">
-          {speakers.map((s) => (
-            <SpeakerCard key={s.name} s={s} />
-          ))}
-        </div>
+        {speakers.length ? (
+          <div className="speaker-grid">
+            {speakers.map((s) => (
+              <SpeakerCard key={s.name} s={s} />
+            ))}
+          </div>
+        ) : (
+          <p className="center">
+            <TBA />
+          </p>
+        )}
       </section>
 
       <section className="page container-xl scroll-target" id="organizers">

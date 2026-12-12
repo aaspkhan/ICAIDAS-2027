@@ -137,9 +137,9 @@ export const tracks = [
 // `date: null` renders as "To be announced". Add `extended` / `original`
 // later if deadlines are extended (the old date is shown struck through).
 export const keyDates = [
-  { label: "Paper Submission Deadline", date: null },
-  { label: "Acceptance Notification", date: null },
-  { label: "Camera Ready Submission", date: null },
+  { label: "Paper Submission Deadline", date: "31st March 2027" },
+  { label: "Acceptance Notification", date: "15th May 2027" },
+  { label: "Camera Ready Submission", date: "30th May 2027" },
   { label: "Conference Dates", date: "30th and 31st July 2027", highlight: true },
 ];
 
@@ -188,19 +188,6 @@ export const registrationGuidelines = [
   "If one of the authors of the paper has registered in the Author's Registration Category, all other authors of the paper may register under the Co-Author's Registration Category if they wish to attend the conference.",
 ];
 
-export const feeCategories = [
-  "Student / Research Scholar",
-  "Faculty / Academician",
-  "Industry Professional",
-  "Co-Author / Attendee",
-];
-
-// `null` renders as "To be announced".
-export const fees = [
-  { region: "Authors from India (INR)", values: [null, null, null, null] },
-  { region: "Authors from outside India (USD)", values: [null, null, null, null] },
-];
-
 export const authorGuidelines = {
   maxPages: 6,
   templates: {
@@ -221,70 +208,9 @@ export const authorGuidelines = {
   ],
 };
 
-export const speakers = [
-  {
-    name: "SATISH KABADE",
-    image: "/images/speakers/satish-kabade.jpg",
-    lines: [
-      { text: "Solutions Architect / Technical Lead (Jul 2023 – Present)", strong: true },
-      { text: "Communication Experts Inc. (CEI)" },
-      { text: "Assigned to Teachers' Retirement System of the City of New York (TRS) — Project: ASPEN" },
-    ],
-  },
-  {
-    name: "Anup Kagalkar",
-    image: "/images/speakers/anup-kagalkar.jpg",
-    lines: [
-      { text: "Technical Lead", strong: true },
-      { text: "SAGITEC SOLUTIONS LLC" },
-      { text: "TAMPA, FL (Feb 2015 - Present)", italic: true },
-    ],
-  },
-  {
-    name: "Elena Pavlyukova",
-    image: "/images/speakers/elena-pavlyukova.jpg",
-    lines: [
-      { text: "Scientific Secretary of the Russian URSI Committee", strong: true },
-      { text: "Senior Researcher" },
-      { text: "Kotelnikov Institute of Radioengineering and Electronics RAS" },
-    ],
-  },
-  {
-    name: "Prof Sergey V. Selishchev",
-    image: "/images/speakers/sergey-selishchev.jpg",
-    lines: [
-      { text: "Director", strong: true },
-      { text: "Institute for Biomedical Systems" },
-      { text: "National Research University of Electronic Technology (MIET)" },
-    ],
-  },
-  {
-    name: "Prof. Thierry GEOFFRE",
-    image: "/images/speakers/thierry-geoffre.jpg",
-    lines: [
-      { text: "Associate Professor in Teaching and Learning French in Pre- and Primary School", strong: true },
-      { text: "University of Luxembourg, Luxembourg" },
-    ],
-    email: "thierry.geoffre@uni.lu",
-  },
-  {
-    name: "Trystan GEOFFRE",
-    image: "/images/speakers/trystan-geoffre.jpg",
-    lines: [
-      { text: "AI Architect and Researcher", strong: true },
-      { text: "Edulwise (Societal Impact Company), Luxembourg" },
-    ],
-    email: "Trystan@edulwise.lu",
-  },
-  {
-    name: "Divyansh Saxena",
-    image: "/images/speakers/divyansh-saxena.jpg",
-    lines: [
-      { text: "Manager at Tredence Inc.", strong: true },
-      { text: "Snowflake Data Superhero" },
-    ],
-  },
-];
+// Keynote speakers are to be announced. An empty list renders "To be announced".
+// Add entries as { name, image: "/images/speakers/<file>.jpg", lines: [{ text, strong?, italic? }], email? }.
+export const speakers = [];
 
 export const committee = {
   vicePatron: [
